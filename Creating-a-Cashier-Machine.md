@@ -8,7 +8,7 @@ For example, you can create a cashier machine named POS-01.
 
 When you have created a cashier machine this is not able to accept payments yet. You must first define the initial balance for that cashier machine. However you can query the current balance at any time.
 
-**POST** /api/v1/balance/POS-01
+**GET** /api/v1/balance/POS-01
 
 ```json
 {
